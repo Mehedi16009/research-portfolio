@@ -1,0 +1,589 @@
+{
+  "profile": {
+    "name": "Md Mehedi Hasan",
+    "role": "PhD Researcher in Informatics and Computing",
+    "institution": "Northern Arizona University, USA",
+    "lab": "Clinical Vision and AI Lab (C-VAIL)",
+    "email": "mehedi.hasan.ict@mbstu.ac.bd",
+    "intro": "I study how medical AI responds when evidence is missing, measurements change, or a model relies on the wrong part of an image.",
+    "bio": "I work on medical imaging, clinical language models and the reliability of AI systems. At Northern Arizona University, I study how to separate biological change from changes in the way an image was acquired. My earlier work in Bangladesh combined computer vision research with teaching computer science and mentoring student teams.",
+    "profiles": {
+      "Google Scholar": "https://scholar.google.com/citations?user=lxCwrhkAAAAJ",
+      "GitHub": "https://github.com/Mehedi16009",
+      "LinkedIn": "https://www.linkedin.com/in/md-mehedi-hasan-878379193/",
+      "ResearchGate": "https://www.researchgate.net/profile/Md-Mehedi-Hasan-29"
+    }
+  },
+  "images": {
+    "portrait": "https://md-mehedi-hasan-resume.vercel.app/images/profile.jpg",
+    "audit": "https://raw.githubusercontent.com/Mehedi16009/Breast_cancer_mammo_marker_audit/main/results/aggregate/figures/heldout_endpoint_audit.png",
+    "clinical": "https://md-mehedi-hasan-resume.vercel.app/images/cilin-llm-20methodology.png",
+    "tumor": "https://md-mehedi-hasan-resume.vercel.app/images/brain-tumor-workflow.png",
+    "sign": "https://md-mehedi-hasan-resume.vercel.app/images/sign-language-pipeline.png",
+    "sentra": "https://md-mehedi-hasan-resume.vercel.app/images/sentraguard-20pipeline-20final.jpg",
+    "faarm": "https://md-mehedi-hasan-resume.vercel.app/images/faarm-defense-workflow.jpg",
+    "redag": "https://md-mehedi-hasan-resume.vercel.app/images/redag-rt-figure.png",
+    "vit": "https://md-mehedi-hasan-resume.vercel.app/images/methodology.jpg",
+    "f1": "https://md-mehedi-hasan-resume.vercel.app/images/f1-car.jpg",
+    "ieee": "https://md-mehedi-hasan-resume.vercel.app/images/ieee-certificate.png",
+    "claude": "https://md-mehedi-hasan-resume.vercel.app/images/anthropic-claude-code-101-certificate.png"
+  },
+  "repositories": [
+    [
+      "BookShop",
+      "https://github.com/Mehedi16009/BookShop",
+      "Earlier software and coursework",
+      "JavaScript",
+      "2019-09-21"
+    ],
+    [
+      "brain-tumor-detection-yolov10",
+      "https://github.com/Mehedi16009/brain-tumor-detection-yolov10",
+      "Selected research",
+      "Jupyter Notebook",
+      "2026-09-08"
+    ],
+    [
+      "BreastCancer-ViTRegNet-XAI",
+      "https://github.com/Mehedi16009/BreastCancer-ViTRegNet-XAI",
+      "Experiments and systems",
+      "Jupyter Notebook",
+      "2026-09-08"
+    ],
+    [
+      "Breast_cancer_mammo_marker_audit",
+      "https://github.com/Mehedi16009/Breast_cancer_mammo_marker_audit",
+      "Selected research",
+      "Python",
+      "2026-12-05"
+    ],
+    [
+      "CLIN-LLM",
+      "https://github.com/Mehedi16009/CLIN-LLM",
+      "Related implementations and data",
+      "Jupyter Notebook",
+      "2025-06-13"
+    ],
+    [
+      "CLIN-LLM-Research-Project",
+      "https://github.com/Mehedi16009/CLIN-LLM-Research-Project",
+      "Related implementations and data",
+      "Jupyter Notebook",
+      "2025-08-02"
+    ],
+    [
+      "CLIN_LLM",
+      "https://github.com/Mehedi16009/CLIN_LLM",
+      "Selected research",
+      "Jupyter Notebook",
+      "2026-05-21"
+    ],
+    [
+      "Colab-DAG-Scheduling-Experiments",
+      "https://github.com/Mehedi16009/Colab-DAG-Scheduling-Experiments",
+      "Experiments and systems",
+      "Jupyter Notebook",
+      "2025-09-04"
+    ],
+    [
+      "DAG-Soft-Real-Time-Optimal-Scheduler---Reproduction",
+      "https://github.com/Mehedi16009/DAG-Soft-Real-Time-Optimal-Scheduler---Reproduction",
+      "Experiments and systems",
+      "Jupyter Notebook",
+      "2026-01-18"
+    ],
+    [
+      "Dice-Game-in-javascript",
+      "https://github.com/Mehedi16009/Dice-Game-in-javascript",
+      "Earlier software and coursework",
+      "JavaScript",
+      "2024-12-12"
+    ],
+    [
+      "F1Tenth-MC-Scheduling",
+      "https://github.com/Mehedi16009/F1Tenth-MC-Scheduling",
+      "Experiments and systems",
+      "Jupyter Notebook",
+      "2025-10-25"
+    ],
+    [
+      "FlappyBird-Game",
+      "https://github.com/Mehedi16009/FlappyBird-Game",
+      "Earlier software and coursework",
+      "Python",
+      "2020-09-22"
+    ],
+    [
+      "Forky-Food-Delivery-website.",
+      "https://github.com/Mehedi16009/Forky-Food-Delivery-website.",
+      "Earlier software and coursework",
+      "SCSS",
+      "2024-12-12"
+    ],
+    [
+      "Guess-My-Number-Game",
+      "https://github.com/Mehedi16009/Guess-My-Number-Game",
+      "Earlier software and coursework",
+      "JavaScript",
+      "2024-12-12"
+    ],
+    [
+      "Ironman-Assistant-Friday",
+      "https://github.com/Mehedi16009/Ironman-Assistant-Friday",
+      "Earlier software and coursework",
+      "Python",
+      "2025-08-12"
+    ],
+    [
+      "Lab-05",
+      "https://github.com/Mehedi16009/Lab-05",
+      "Earlier software and coursework",
+      "",
+      "2020-09-25"
+    ],
+    [
+      "Lab-06",
+      "https://github.com/Mehedi16009/Lab-06",
+      "Earlier software and coursework",
+      "",
+      "2020-09-30"
+    ],
+    [
+      "LAB-REPORT-03",
+      "https://github.com/Mehedi16009/LAB-REPORT-03",
+      "Earlier software and coursework",
+      "",
+      "2020-09-11"
+    ],
+    [
+      "Lab-report-04",
+      "https://github.com/Mehedi16009/Lab-report-04",
+      "Earlier software and coursework",
+      "",
+      "2020-09-18"
+    ],
+    [
+      "LAST-Retention-Aware-SSD-Simulator",
+      "https://github.com/Mehedi16009/LAST-Retention-Aware-SSD-Simulator",
+      "Experiments and systems",
+      "Python",
+      "2025-12-15"
+    ],
+    [
+      "LLM-Based-Sentry-Cyber-Security-",
+      "https://github.com/Mehedi16009/LLM-Based-Sentry-Cyber-Security-",
+      "Related implementations and data",
+      "Jupyter Notebook",
+      "2026-05-06"
+    ],
+    [
+      "Mali-GPU-Firmware-Attestation-Defense-system-Against-MOLE-Attack-",
+      "https://github.com/Mehedi16009/Mali-GPU-Firmware-Attestation-Defense-system-Against-MOLE-Attack-",
+      "Selected research",
+      "Jupyter Notebook",
+      "2025-10-09"
+    ],
+    [
+      "Mehedi",
+      "https://github.com/Mehedi16009/Mehedi",
+      "Personal sites and empty repositories",
+      "",
+      "2019-09-21"
+    ],
+    [
+      "mehedi.hasan.github.io",
+      "https://github.com/Mehedi16009/mehedi.hasan.github.io",
+      "Personal sites and empty repositories",
+      "JavaScript",
+      "2026-01-12"
+    ],
+    [
+      "Mehedi16009.github.io",
+      "https://github.com/Mehedi16009/Mehedi16009.github.io",
+      "Personal sites and empty repositories",
+      "",
+      "2025-10-09"
+    ],
+    [
+      "Modal-Project",
+      "https://github.com/Mehedi16009/Modal-Project",
+      "Earlier software and coursework",
+      "CSS",
+      "2024-12-12"
+    ],
+    [
+      "netsquid-quantum-network-simulation",
+      "https://github.com/Mehedi16009/netsquid-quantum-network-simulation",
+      "Experiments and systems",
+      "Python",
+      "2025-12-19"
+    ],
+    [
+      "Online-Booking-System-project",
+      "https://github.com/Mehedi16009/Online-Booking-System-project",
+      "Earlier software and coursework",
+      "JavaScript",
+      "2024-12-12"
+    ],
+    [
+      "Real-Time-Mapty-Project-",
+      "https://github.com/Mehedi16009/Real-Time-Mapty-Project-",
+      "Earlier software and coursework",
+      "JavaScript",
+      "2024-12-12"
+    ],
+    [
+      "ReDAG-RT",
+      "https://github.com/Mehedi16009/ReDAG-RT",
+      "Selected research",
+      "C++",
+      "2026-06-25"
+    ],
+    [
+      "ros2-realtime-scheduling-framework",
+      "https://github.com/Mehedi16009/ros2-realtime-scheduling-framework",
+      "Related implementations and data",
+      "C++",
+      "2026-03-09"
+    ],
+    [
+      "ROS2-with-Four-wheel-visual-LiDAR-obstacle-avoidance",
+      "https://github.com/Mehedi16009/ROS2-with-Four-wheel-visual-LiDAR-obstacle-avoidance",
+      "Experiments and systems",
+      "",
+      "2026-02-07"
+    ],
+    [
+      "ros2_multi_dag_rp_scheduler",
+      "https://github.com/Mehedi16009/ros2_multi_dag_rp_scheduler",
+      "Related implementations and data",
+      "C++",
+      "2026-03-06"
+    ],
+    [
+      "rvprober-simulated-sensor-attack-hardness",
+      "https://github.com/Mehedi16009/rvprober-simulated-sensor-attack-hardness",
+      "Experiments and systems",
+      "Jupyter Notebook",
+      "2025-12-16"
+    ],
+    [
+      "Sentra-Guard",
+      "https://github.com/Mehedi16009/Sentra-Guard",
+      "Selected research",
+      "Python",
+      "2026-05-15"
+    ],
+    [
+      "Sign-Language",
+      "https://github.com/Mehedi16009/Sign-Language",
+      "Related implementations and data",
+      "Python",
+      "2024-10-11"
+    ],
+    [
+      "Sign-Language-dataset",
+      "https://github.com/Mehedi16009/Sign-Language-dataset",
+      "Related implementations and data",
+      "",
+      "2024-10-11"
+    ],
+    [
+      "Sign-Language-Detection-using-YOLOv8",
+      "https://github.com/Mehedi16009/Sign-Language-Detection-using-YOLOv8",
+      "Selected research",
+      "Jupyter Notebook",
+      "2026-09-08"
+    ],
+    [
+      "SpaceShipGame",
+      "https://github.com/Mehedi16009/SpaceShipGame",
+      "Earlier software and coursework",
+      "Python",
+      "2020-10-07"
+    ],
+    [
+      "Travel",
+      "https://github.com/Mehedi16009/Travel",
+      "Personal sites and empty repositories",
+      "",
+      "2022-03-11"
+    ],
+    [
+      "TravelProject",
+      "https://github.com/Mehedi16009/TravelProject",
+      "Personal sites and empty repositories",
+      "",
+      "2020-03-06"
+    ],
+    [
+      "Unity-Handtracking-Mediapipe",
+      "https://github.com/Mehedi16009/Unity-Handtracking-Mediapipe",
+      "Experiments and systems",
+      "Python",
+      "2025-09-02"
+    ],
+    [
+      "wemem-cifar10-privacy-defense",
+      "https://github.com/Mehedi16009/wemem-cifar10-privacy-defense",
+      "Experiments and systems",
+      "Jupyter Notebook",
+      "2025-08-11"
+    ]
+  ],
+  "research": [
+    [
+      "Healthcare and medical AI",
+      "How can a model tell when to ask for help? I study uncertainty in symptom classification and how image acquisition affects cancer detection.",
+      "clinical",
+      "tumor",
+      "audit"
+    ],
+    [
+      "Biology and physics-informed AI",
+      "My doctoral research asks when the physics of image acquisition and prior biological knowledge can constrain what we infer from serial MRI scans.",
+      "biotrace",
+      "mri"
+    ],
+    [
+      "Trustworthy and explainable AI",
+      "I design comparisons that change a suspected shortcut while preserving the signal of interest. Matched controls help separate a specific effect from the cost of editing an input.",
+      "audit",
+      "vit",
+      "privacy"
+    ],
+    [
+      "Language and foundation models",
+      "Retrieval can supply context for a clinical answer or a safety decision. I study how to check that context, flag uncertainty and give people a way to review the output.",
+      "clinical",
+      "sentra",
+      "toxicity"
+    ],
+    [
+      "AI security and safety",
+      "I study how adversarial inputs, training-data exposure and timing constraints affect a system. The test depends on where the failure can occur, from prompts to firmware.",
+      "sentra",
+      "privacy",
+      "faarm",
+      "redag",
+      "f1",
+      "sensors"
+    ],
+    [
+      "Computer vision and multimodal learning",
+      "I study the relationship between what a model can see and what it can predict, from missing MRI sequences to hand movements in a video stream.",
+      "mri",
+      "sign",
+      "tumor",
+      "federated",
+      "hands"
+    ]
+  ],
+  "experience": [
+    [
+      "Aug 2026 – present",
+      "PhD researcher",
+      "Clinical Vision and AI Lab · Northern Arizona University",
+      "Study reliability in medical imaging, with a focus on missing MRI sequences, patient-level uncertainty and controlled tests of image classifiers."
+    ],
+    [
+      "Aug 2026 – present",
+      "Graduate teaching assistant",
+      "Electrical Engineering I Lab · Northern Arizona University",
+      "Teach circuit analysis, measurement and troubleshooting across four sections serving more than 160 students. Help students explain differences between PSpice simulations and bench measurements."
+    ],
+    [
+      "Oct – Nov 2026",
+      "NSF I-Corps Aspire · Cohort 29",
+      "Customer discovery",
+      "Planned clinician outreach for an AI-assisted rare-disease screening concept, focusing on how a new tool would fit clinical work."
+    ],
+    [
+      "2022 – 2026",
+      "Lecturer and senior lecturer",
+      "Computer Science and Engineering · Global Institute of Information Technology, Bangladesh",
+      "Taught AI, software engineering, data and telecommunications, compiler design and C in English. Supervised capstone projects, contributed to curriculum development and mentored students on careers and further study."
+    ],
+    [
+      "June 2025",
+      "7th AI Symposium",
+      "University of South Dakota · South Dakota Biomedical Computation Consortium",
+      "Participated in sessions on AI and biomedical computation, June 26–27.",
+      "ieee"
+    ],
+    [
+      "2025",
+      "Claude Code 101",
+      "Anthropic",
+      "Completed training in AI-assisted software development and prompting.",
+      "claude"
+    ],
+    [
+      "Dec 2024 – Jan 2025",
+      "External Python instructor",
+      "EDGE Bangladesh · Mawlana Bhashani Science and Technology University",
+      "Taught Python in the World Bank-funded EDGE program."
+    ],
+    [
+      "2019 – 2020",
+      "Program committee member",
+      "IEEE MBSTU Student Branch",
+      "Organized technical workshops, including an Arduino and IoT session for more than 100 participants."
+    ]
+  ],
+  "education": [
+    [
+      "2026 – 2031",
+      "PhD in Informatics and Computing",
+      "Northern Arizona University, USA · School of Informatics, Computing, and Cyber Systems",
+      "Entered August 2026. Expected June 2031. Cumulative GPA 4.00/4.00 through Fall 2026."
+    ],
+    [
+      "2016 – 2022",
+      "BSc in Engineering",
+      "Mawlana Bhashani Science and Technology University, Bangladesh",
+      "Information and Communication Technology."
+    ]
+  ],
+  "skills": {
+    "Programming languages": "Python, C, C++, C#, Java, JavaScript, R, MATLAB",
+    "Machine learning": "Classification, transfer learning, federated learning, model pruning, gradient boosting",
+    "Deep learning": "PyTorch, TensorFlow, Keras, self-supervised learning, SimSiam, CNNs, transformers",
+    "Computer vision": "OpenCV, YOLO, ResNet, EfficientNet, MobileNetV3, InceptionV3, MediaPipe, Roboflow",
+    "LLMs and NLP": "Hugging Face, BioBERT, FLAN-T5, Sentence-BERT, retrieval-augmented generation, FAISS",
+    "Medical imaging": "MRI, mammography, multimodal segmentation, participant-disjoint evaluation",
+    "Explainable AI": "Controlled perturbations, matched controls, sensitivity analysis, uncertainty estimation",
+    "Statistical and research methods": "Paired experiments, bootstrap confidence intervals, ROC AUC, Monte Carlo dropout, latency benchmarks",
+    "Development tools and frameworks": "Git, ROS 2, Gazebo, NetSquid, Unity, NumPy, pandas, Matplotlib, HTML, CSS, LaTeX"
+  },
+  "resources": [
+    [
+      "sign",
+      "Hand signs",
+      "520 images across 34 classes captured and annotated for YOLOv8. The Roboflow workspace and the GitHub data repository are separate releases. Check the version before comparing metrics.",
+      {
+        "Roboflow": "https://app.roboflow.com/computer-vision-by-mehedi/sign-language-kqyow/2",
+        "Annotations": "https://github.com/Mehedi16009/Sign-Language-dataset",
+        "Related code": "https://github.com/Mehedi16009/Sign-Language"
+      }
+    ],
+    [
+      "tumor",
+      "Brain tumor MRI",
+      "Converted 3,064 multiclass images from MAT to JPG and annotated them for detection. The binary benchmark uses 1,008 images. Roboflow may require sign-in.",
+      {
+        "Annotated data": "https://app.roboflow.com/computer-vision-by-mehedi/brain-tumor-detection-mri-6677c/4",
+        "Model workspace": "https://app.roboflow.com/computer-vision-by-mehedi/brain-tumour-detection-mri/models/brain-tumour-detection-mri/1"
+      }
+    ],
+    [
+      "audit",
+      "CBIS-DDSM",
+      "The Cancer Imaging Archive hosts the mammography data. The public project provides aggregate results, scripts and a synthetic fixture. It excludes participant-level predictions and review panels.",
+      {
+        "TCIA collection": "https://www.cancerimagingarchive.net/collection/cbis-ddsm/",
+        "Audit files": "https://github.com/Mehedi16009/Breast_cancer_mammo_marker_audit"
+      }
+    ],
+    [
+      "clinical",
+      "Symptom2Disease and MedDialog",
+      "The CLIN-LLM study used 1,200 symptom records across 24 disease categories for classification and a separate dialogue corpus for retrieval.",
+      {
+        "Symptom2Disease": "https://www.kaggle.com/datasets/niyarrbarman/symptom2disease",
+        "MedDialog": "https://aclanthology.org/2020.emnlp-main.743/"
+      }
+    ],
+    [
+      "sentra",
+      "HarmBench-28K",
+      "The Sentra-Guard evaluation set is described in the preprint. Consult its construction and split details before comparing it to the upstream HarmBench benchmark.",
+      {
+        "Evaluation code": "https://github.com/Mehedi16009/Sentra-Guard",
+        "Upstream project": "https://github.com/centerforaisafety/HarmBench"
+      }
+    ],
+    [
+      "privacy",
+      "CIFAR-10",
+      "The University of Toronto image collection contains 60,000 examples across ten classes. Used to compare test accuracy and membership inference after pruning.",
+      {
+        "Data source": "https://www.cs.toronto.edu/~kriz/cifar.html"
+      }
+    ],
+    [
+      "redag",
+      "Synthetic ROS 2 workloads",
+      "Scheduling experiments, implementation files, workload configurations and timing plots. The evaluated pipelines are synthetic.",
+      {
+        "Benchmark files": "https://github.com/Mehedi16009/ReDAG-RT"
+      }
+    ],
+    [
+      "mri",
+      "BraTS 2023",
+      "Brain tumor segmentation challenge data for studying incomplete MRI inputs. Access conditions are set by the challenge organizers.",
+      {
+        "Challenge": "https://www.synapse.org/Synapse:syn51156910/wiki/622351"
+      }
+    ]
+  ],
+  "updates": [
+    [
+      "December 2026",
+      "Preprint",
+      "What changes when we redraw a mammography marker?",
+      "The paired audit compares a marker redraw with an edit of similar magnitude away from the breast. The uncertainty interval on the signed effect spans zero.",
+      "audit"
+    ],
+    [
+      "November 2026",
+      "Training",
+      "Completing NSF I-Corps Aspire",
+      "I finished the customer discovery program with a plan to ask clinicians where an AI screening tool could fit into their workflow.",
+      "experience"
+    ],
+    [
+      "Fall 2026",
+      "Research",
+      "Missing sequences in brain MRI",
+      "Our C-VAIL team submitted a study to CVPR 2027 on using only the evidence available to the segmentation model when constructing supervision targets.",
+      "mri"
+    ],
+    [
+      "August 2026",
+      "Milestone",
+      "Beginning doctoral research in Flagstaff",
+      "I joined Northern Arizona University as a PhD student in Informatics and Computing and began teaching in the Electrical Engineering I lab.",
+      "about"
+    ],
+    [
+      "August 2026",
+      "Journal article",
+      "CLIN-LLM in PLOS ONE",
+      "Our study examines how a clinical language pipeline can flag uncertain predictions for review and check medication suggestions.",
+      "clinical"
+    ],
+    [
+      "March 2026",
+      "Preprint",
+      "Measuring tail latency in ROS 2",
+      "ReDAG-RT evaluates the effect of limiting concurrent callbacks when several computation graphs share an executor.",
+      "redag"
+    ],
+    [
+      "September 2025",
+      "Journal article",
+      "NeuroYOLO published online",
+      "We combined a lightweight feature extractor with YOLOv10 to study the trade-off between MRI detection performance and inference time.",
+      "tumor"
+    ],
+    [
+      "June 2025",
+      "Symposium",
+      "AI and biomedical computation",
+      "I participated in the 7th AI Symposium at the University of South Dakota.",
+      "experience"
+    ]
+  ]
+}
