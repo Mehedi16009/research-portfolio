@@ -1,0 +1,138 @@
+[
+  {
+    "id": "audit",
+    "title": "Same-Meaning Marker Redraws and Image Transformations in Mammography Classifiers: An Exploratory Paired Audit on CBIS-DDSM",
+    "authors": [
+      "Md Mehedi Hasan",
+      "Nayeem Hasan",
+      "Khondker Fariha Hossain"
+    ],
+    "venue": "arXiv · 2612.21220",
+    "year": 2026,
+    "status": "Preprint",
+    "doi": "10.48550/arXiv.2612.21220",
+    "pdf": "https://arxiv.org/pdf/2612.21220"
+  },
+  {
+    "id": "clinical",
+    "title": "CLIN-LLM: A safety-constrained hybrid framework for clinical diagnosis and treatment generation",
+    "authors": [
+      "Md. Mehedi Hasan",
+      "Md. Abir Hossain",
+      "Farman Hossain Sayem",
+      "Bikash Kumar Paul",
+      "Ziaur Rahman",
+      "Mohammad Shorif Uddin",
+      "Rafid Mostafiz"
+    ],
+    "venue": "PLOS ONE 21(8), e0348611",
+    "year": 2026,
+    "status": "Journal article",
+    "doi": "10.1371/journal.pone.0348611",
+    "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0348611&type=printable"
+  },
+  {
+    "id": "tumor",
+    "title": "NeuroYOLO: A Lightweight YOLOv10-MobileNetV3 Framework for Real-Time Brain Tumor Detection in MRI Scans",
+    "authors": [
+      "Md. Mehedi Hasan",
+      "Bikash Kumar Paul",
+      "Mohammad Shorif Uddin",
+      "Mehedi Hasan Talukder",
+      "Rafid Mostafiz"
+    ],
+    "venue": "Biomedical Materials & Devices 4, 4592–4617 · Online 2025",
+    "year": 2026,
+    "status": "Journal article",
+    "doi": "10.1007/s44174-025-00501-3",
+    "pdf": ""
+  },
+  {
+    "id": "redag",
+    "title": "ReDAG-RT: Global Rate-Priority Scheduling for Real-Time Multi-DAG Execution in ROS 2",
+    "authors": [
+      "Md. Mehedi Hasan",
+      "Rafid Mostafiz",
+      "Bikash Kumar Paul",
+      "Md. Abir Hossain",
+      "Ziaur Rahman"
+    ],
+    "venue": "arXiv · 2603.18238",
+    "year": 2026,
+    "status": "Preprint",
+    "doi": "10.48550/arXiv.2603.18238",
+    "pdf": "https://arxiv.org/pdf/2603.18238"
+  },
+  {
+    "id": "mri",
+    "title": "Conditioning-Matched Privileged Supervision for Multi-modal Medical Image Segmentation with Missing Modalities",
+    "authors": [
+      "Hao Guo",
+      "Md Mehedi Hasan",
+      "Khondker Fariha Hossain"
+    ],
+    "venue": "Submitted to CVPR 2027",
+    "year": 2026,
+    "status": "Submission",
+    "doi": "",
+    "pdf": ""
+  },
+  {
+    "id": "sentra",
+    "title": "Sentra-Guard: A Real-Time Multilingual Defense Against Adversarial LLM Prompts",
+    "authors": [
+      "Md. Mehedi Hasan",
+      "Sk Tanzir Mehedi",
+      "Ziaur Rahman",
+      "Rafid Mostafiz",
+      "Md. Abir Hossain"
+    ],
+    "venue": "arXiv · 2510.22628v2",
+    "year": 2025,
+    "status": "Preprint",
+    "doi": "10.48550/arXiv.2510.22628",
+    "pdf": "https://arxiv.org/pdf/2510.22628v2"
+  },
+  {
+    "id": "faarm",
+    "title": "FAARM: Firmware Attestation and Authentication Framework for Mali GPUs",
+    "authors": [
+      "Md. Mehedi Hasan"
+    ],
+    "venue": "arXiv · 2510.22566",
+    "year": 2025,
+    "status": "Preprint",
+    "doi": "10.48550/arXiv.2510.22566",
+    "pdf": "https://arxiv.org/pdf/2510.22566"
+  },
+  {
+    "id": "sign",
+    "title": "Advancing real-time sign language detection for deaf and hearing-impaired communities: a customized YOLOv8 approach with tailored annotations in computer vision",
+    "authors": [
+      "Mehedi Hasan",
+      "Bikash Kumar Paul",
+      "Nazrul Islam",
+      "Rafid Mostafiz"
+    ],
+    "venue": "BMC Artificial Intelligence 1, 11",
+    "year": 2025,
+    "status": "Journal article",
+    "doi": "10.1186/s44398-025-00010-9",
+    "pdf": "https://link.springer.com/content/pdf/10.1186/s44398-025-00010-9.pdf"
+  },
+  {
+    "id": "federated",
+    "title": "A Hybrid Federated Learning Approach for Alzheimer's Disease Diagnosis Using EfficientNet",
+    "authors": [
+      "Md Al Amin",
+      "Bikash Kumar Paul",
+      "Rafid Mostafiz",
+      "Md Mehedi Hasan"
+    ],
+    "venue": "Fourth author · No public record",
+    "year": "Undated",
+    "status": "Manuscript",
+    "doi": "",
+    "pdf": ""
+  }
+]
