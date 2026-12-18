@@ -1,0 +1,369 @@
+{
+  "audit": {
+    "title": "Same mammogram, different marker",
+    "area": "Medical imaging",
+    "stage": "Preprint",
+    "repo": 3,
+    "question": "Does the way a view marker is drawn affect a malignancy score, even when the marker means the same thing and every breast pixel stays fixed?",
+    "method": "I built a paired PyTorch audit. A frozen ResNet-18 scored the original mammogram, a same-meaning redraw and an off-tissue sham edit matched for the amount of pixel change. Pixel checks verified that breast tissue stayed unchanged.",
+    "test": "Of 349 held-out CBIS-DDSM participants, 78 qualified for the marker audit. A separate analysis used 244 validation participants to compare a scratch model and a SimSiam-pretrained model under contrast enhancement, padding and rotations of ±5°.",
+    "result": "The mean signed redraw-minus-sham difference was +0.73 percentage points (95% bootstrap interval −0.32 to +1.90). Padding and resizing alone moved scores by 14.24 points for the scratch model and 17.54 for SimSiam.",
+    "limit": "The interval spans zero. These data do not establish a marker-specific effect or an advantage for either model. Marker removal and consistency training remain follow-up questions.",
+    "steps": [
+      "Original image",
+      "Redraw and matched sham",
+      "Paired score difference"
+    ],
+    "links": {}
+  },
+  "clinical": {
+    "title": "CLIN-LLM",
+    "area": "Clinical NLP",
+    "stage": "Journal article",
+    "repo": 6,
+    "question": "When should a symptom classifier defer to a person, and how can a language model check a treatment suggestion before showing it?",
+    "method": "I combined BioBERT classification and Monte Carlo dropout with a review path for uncertain cases. Biomedical Sentence-BERT retrieves relevant dialogues for FLAN-T5. A final check screens for drug interactions and antibiotic use.",
+    "test": "We evaluated classification on the 24-disease Symptom2Disease benchmark. The retrieval step drew on MedDialog. Medication safety was evaluated separately.",
+    "result": "Classification F1 reached 0.98. In the study’s safety comparison, the pipeline produced 67% fewer unsafe antibiotic suggestions than GPT-5.",
+    "limit": "The safety comparison measures model suggestions under the study protocol. It does not establish patient outcomes or clinical readiness.",
+    "steps": [
+      "Symptom classification",
+      "Evidence retrieval",
+      "Generation and safety checks"
+    ],
+    "links": {
+      "Earlier version": "https://arxiv.org/abs/2510.22609"
+    }
+  },
+  "mri": {
+    "title": "Learning from incomplete MRI",
+    "area": "Multimodal learning",
+    "stage": "Submitted manuscript",
+    "repo": null,
+    "question": "How should a segmentation model learn when an MRI sequence that shows a lesion is absent at prediction time?",
+    "method": "Our C-VAIL team studied conditioning-matched privileged supervision. Cross-fitted targets depend on the sequences visible to the model at training time. I am second author on this work.",
+    "test": "The BraTS 2023 evaluation separates cases by whether the available sequences contain the relevant evidence, and examines false lesions alongside segmentation overlap.",
+    "result": "We submitted the manuscript to CVPR 2027 in 2026.",
+    "limit": "The submission is under consideration. The experimental settings concern specific MRI sequences and tumor segmentation tasks.",
+    "steps": [
+      "Available sequences",
+      "Matched supervision",
+      "Evidence-stratified evaluation"
+    ],
+    "links": {}
+  },
+  "biotrace": {
+    "title": "BioTrace-MRI",
+    "area": "Longitudinal imaging",
+    "stage": "Research proposal",
+    "repo": null,
+    "question": "When a patient changes scanners, how much of the difference between two scans can we attribute to biology?",
+    "method": "I formulated conditions for identifying individual change and proposed a heteroscedastic model with deep ensembles and stratified conformal calibration. The decision rule distinguishes change, stability, indeterminate evidence and abstention.",
+    "test": "The proposed evaluation compares repeated and longitudinal scans across scanner conditions. Planned baselines include FreeSurfer, SIENA, longComBat and HACA3.",
+    "result": "The research plan defines six experiments across seven candidate datasets.",
+    "limit": "The study is at the design stage. Coverage and clinical performance remain to be measured.",
+    "steps": [
+      "Serial scans",
+      "Scanner variation",
+      "Interval for change"
+    ],
+    "links": {}
+  },
+  "tumor": {
+    "title": "NeuroYOLO",
+    "area": "Medical imaging",
+    "stage": "Journal article",
+    "repo": 1,
+    "question": "Can a smaller feature extractor keep brain tumor detection fast without losing localization accuracy?",
+    "method": "We integrated a MobileNetV3 feature extractor with YOLOv10. I prepared MRI images and annotations for the detection workflow. Earlier project materials use the name NeuroScope.",
+    "test": "We evaluated binary and multiclass detection separately, using 1,008 and 3,064 labeled images respectively. Both tasks used mean average precision at an intersection-over-union threshold of 0.50.",
+    "result": "The study reports 97.2% mAP@0.50 on the binary set and 96.0% on the multiclass set, with inference below 10 ms per image.",
+    "limit": "Timing depends on hardware and input size. These image-level benchmarks do not establish generalization to a new hospital.",
+    "steps": [
+      "MRI input",
+      "MobileNetV3 features",
+      "YOLOv10 detections"
+    ],
+    "links": {}
+  },
+  "sentra": {
+    "title": "Sentra-Guard",
+    "area": "Language model safety",
+    "stage": "Preprint",
+    "repo": 34,
+    "question": "How quickly can a screening system identify multilingual adversarial prompts while allowing benign requests?",
+    "method": "I combined transformer classification with a FAISS index of Sentence-BERT embeddings. Human review supplies updates to the reference set.",
+    "test": "The revised preprint compares prompt detectors on its HarmBench-28K evaluation and reports classification measures alongside inference time.",
+    "result": "The v2 comparison table reports 99.98% F1, 100% precision, 99.97% recall and 47 ms mean latency.",
+    "limit": "These values refer to the specified benchmark. New languages, prompt distributions and adaptive behavior require separate tests.",
+    "steps": [
+      "Prompt encoding",
+      "Semantic retrieval",
+      "Review and feedback"
+    ],
+    "links": {}
+  },
+  "sign": {
+    "title": "Real-time hand sign detection",
+    "area": "Computer vision",
+    "stage": "Journal article",
+    "repo": 37,
+    "question": "Can a lightweight detector distinguish visually similar hand signs quickly enough for a live interface?",
+    "method": "I captured and annotated gesture images in Roboflow and integrated InceptionV3 features into a custom YOLOv8 detector. Separate TensorFlow demonstrations explore real-time recognition and short explanations of signs.",
+    "test": "The collection contains 520 images across 34 classes. We evaluated localization at fixed and varying overlap thresholds and measured per-image inference time.",
+    "result": "The paper reports 99.5% mAP@0.50 and 86.2% mAP@0.50–0.95, with a mean inference time of 4.6 ms.",
+    "limit": "Isolated gesture recognition covers a limited vocabulary. Continuous signing, grammar and variation across signers require further study.",
+    "steps": [
+      "Gesture frames",
+      "InceptionV3 features",
+      "YOLOv8 localization"
+    ],
+    "links": {
+      "Research demo": "https://youtu.be/ynO_RJ7AY1o",
+      "TensorFlow demo 1": "https://youtube.com/shorts/5e-BY2zsPUA",
+      "TensorFlow demo 2": "https://youtube.com/shorts/9HBhKD4XEwc"
+    }
+  },
+  "redag": {
+    "title": "ReDAG-RT",
+    "area": "Real-time systems",
+    "stage": "Preprint",
+    "repo": 29,
+    "question": "When computation graphs share a ROS 2 executor, can a scheduler reduce interference and missed deadlines?",
+    "method": "I implemented a user-space priority queue ordered by callback activation rate. Per-graph limits bound concurrency without modifying the Linux scheduler or ROS 2 API.",
+    "test": "Synthetic multi-graph workloads compare default executors with rate-based scheduling. The experiments vary deadlines, thread counts and concurrency limits.",
+    "result": "Across the tested settings, deadline miss rates fell by up to 29.7% and 99th-percentile response time by up to 42.9%.",
+    "limit": "The maxima come from synthetic configurations. Physical robots and different workloads can exhibit different timing behavior.",
+    "steps": [
+      "Ready callbacks",
+      "Rate-priority queue",
+      "Bounded execution"
+    ],
+    "links": {}
+  },
+  "faarm": {
+    "title": "FAARM",
+    "area": "Systems security",
+    "stage": "Preprint",
+    "repo": 21,
+    "question": "How can a GPU firmware loader verify what it loads and keep that image intact until execution?",
+    "method": "I designed a software model of a Mali GPU firmware load path. It uses ECDSA signatures, OpenSSL verification, version checks and a modeled lock on the verified region.",
+    "test": "The emulation compares valid loads with changes made before verification and attempted overwrites after verification.",
+    "result": "The prototype rejected the modeled changes and measured 1.34 ms mean verification latency.",
+    "limit": "The lock is emulated. This is a software feasibility study without hardware validation.",
+    "steps": [
+      "Signed firmware",
+      "Integrity check",
+      "Protected load"
+    ],
+    "links": {}
+  },
+  "federated": {
+    "title": "Federated Alzheimer’s detection",
+    "area": "Medical imaging",
+    "stage": "Collaborative manuscript",
+    "repo": null,
+    "question": "How can researchers train a shared MRI classifier when brain scans are distributed across sites?",
+    "method": "The study uses EfficientNet-B0 in a federated learning setup. I am the fourth author.",
+    "test": "The project partitions MRI images into five simulated clients and includes three evaluation rounds per client.",
+    "result": "The study explores decentralized model training. Its manuscript is listed separately from peer-reviewed work.",
+    "limit": "Partitioning one dataset does not capture all differences between hospitals or provide a formal privacy guarantee.",
+    "steps": [
+      "Client MRI subsets",
+      "Local training",
+      "Shared classifier"
+    ],
+    "links": {}
+  },
+  "vit": {
+    "title": "ViT-RegNetXAI",
+    "area": "Explainable AI",
+    "stage": "Prototype",
+    "repo": 2,
+    "question": "Which parts of a mammogram influence a hybrid classifier?",
+    "method": "The prototype combines Vision Transformer and RegNet features with Grad-CAM and SHAP. The broader design explores links between image features and textual explanations.",
+    "test": "The notebook uses CBIS-DDSM images to examine global and local features.",
+    "result": "The public implementation documents the image classification and attribution workflow.",
+    "limit": "An attribution map alone cannot show causal dependence. The separate marker audit uses paired edits to test sensitivity.",
+    "steps": [
+      "Mammogram",
+      "ViT and RegNet",
+      "Attribution"
+    ],
+    "links": {}
+  },
+  "privacy": {
+    "title": "WEMEM",
+    "area": "Privacy",
+    "stage": "Reproduction and extension",
+    "repo": 42,
+    "question": "Can a smaller network retain test accuracy while revealing less about membership in its training set?",
+    "method": "I combined iterative pruning, memorization estimates and retraining in PyTorch.",
+    "test": "CIFAR-10 experiments compare classification accuracy with exposure to a confidence-based membership inference test.",
+    "result": "The notebook reports privacy and accuracy together for several pruning settings.",
+    "limit": "The evaluation is specific to the tested inference method and carries no formal privacy guarantee.",
+    "steps": [
+      "Training",
+      "Iterative pruning",
+      "Privacy audit"
+    ],
+    "links": {}
+  },
+  "hands": {
+    "title": "Hand tracking in Unity",
+    "area": "Human-computer interaction",
+    "stage": "Prototype",
+    "repo": 41,
+    "question": "How can a webcam drive direct interaction with a 3D object?",
+    "method": "I streamed MediaPipe hand landmarks from Python to Unity over UDP and mapped gestures to object motion.",
+    "test": "The prototype connects a live camera feed to a Unity scene. A related mathematical gesture interface explores YOLOv5, ONNX and Unity Barracuda for accessible interaction.",
+    "result": "The demonstration shows gesture-driven manipulation of virtual objects.",
+    "limit": "A demonstration leaves accessibility outcomes and tracking stability under occlusion open.",
+    "steps": [
+      "Camera",
+      "MediaPipe landmarks",
+      "Unity scene"
+    ],
+    "links": {
+      "Video demonstration": "https://youtu.be/Fsz2RdAvp9E"
+    }
+  },
+  "f1": {
+    "title": "F1Tenth scheduling",
+    "area": "Cyber-physical systems",
+    "stage": "Reproduction and extension",
+    "repo": 10,
+    "question": "When should an autonomous vehicle prioritize obstacle detection over other tasks?",
+    "method": "I reproduced a physics-informed mixed-criticality scheduling strategy and modeled transitions between criticality levels.",
+    "test": "Monte Carlo simulations vary vehicle and obstacle conditions and compare outcomes under different schedules.",
+    "result": "The notebook tracks simulated crashes under alternative mode-switching rules.",
+    "limit": "The result depends on the simulation model and random seeds. No physical deployment is implied.",
+    "steps": [
+      "Vehicle state",
+      "Mode selection",
+      "Safety evaluation"
+    ],
+    "links": {}
+  },
+  "sensors": {
+    "title": "RVProber",
+    "area": "Cyber-physical systems",
+    "stage": "Simulation",
+    "repo": 33,
+    "question": "How do physical and sensor constraints change a robotic vehicle’s vulnerability?",
+    "method": "I reproduced a sensor robustness study in a synthetic environment, separating the effect of sensor type from the simulated vehicle state.",
+    "test": "Seeded simulations compare conditions across sensor models and vehicle configurations.",
+    "result": "The notebooks summarize how modeled vulnerability varies across scenarios.",
+    "limit": "The scenarios use synthetic data and cannot predict the behavior of a particular real vehicle.",
+    "steps": [
+      "Synthetic sensors",
+      "Scenario comparison",
+      "Sensitivity analysis"
+    ],
+    "links": {}
+  },
+  "dag": {
+    "title": "Gang-task scheduling",
+    "area": "Real-time systems",
+    "stage": "Reproduction",
+    "repo": 7,
+    "question": "How do precedence constraints and shared accelerators affect response time?",
+    "method": "I modeled directed acyclic graphs of tasks on heterogeneous CPU and GPU resources, with multiple workers assigned to a task.",
+    "test": "A parameterized Colab workflow compares scheduling configurations. A companion reproduction studies soft real-time DAG scheduling.",
+    "result": "The notebooks visualize scheduling and response times under controlled workloads.",
+    "limit": "These are simulation studies of selected models and policies.",
+    "steps": [
+      "Task graph",
+      "Worker allocation",
+      "Response time"
+    ],
+    "links": {
+      "Companion study": "https://github.com/Mehedi16009/DAG-Soft-Real-Time-Optimal-Scheduler---Reproduction"
+    }
+  },
+  "last": {
+    "title": "LAST",
+    "area": "Storage systems",
+    "stage": "Simulator",
+    "repo": 19,
+    "question": "How can a storage system retain older versions while reclaiming space?",
+    "method": "I implemented an SSD simulator with immutable version chains and garbage collection that prioritizes expiration deadlines.",
+    "test": "Small flash translation layer experiments track write activity and block eligibility over time.",
+    "result": "The implementation provides plots and metrics for inspecting retention behavior.",
+    "limit": "The simulator abstracts away physical SSD firmware and device wear.",
+    "steps": [
+      "Versioned writes",
+      "Retention window",
+      "Block reclamation"
+    ],
+    "links": {}
+  },
+  "netsquid": {
+    "title": "Quantum network simulation",
+    "area": "Scientific computing",
+    "stage": "Reproduction",
+    "repo": 26,
+    "question": "What changes when a quantum link becomes a long chain of repeaters?",
+    "method": "I reproduced NetSquid discrete-event experiments on Apple Silicon, beginning with Bell pairs and extending to multi-node networks.",
+    "test": "The study compares event simulation with analytical estimates of loss and delay.",
+    "result": "The repository distinguishes simulated networks of up to 500 nodes from analytical projections at 1,000 nodes.",
+    "limit": "The largest projections depend on idealized link parameters.",
+    "steps": [
+      "Bell pairs",
+      "Network simulation",
+      "Scaling analysis"
+    ],
+    "links": {}
+  },
+  "lidar": {
+    "title": "LiDAR obstacle avoidance",
+    "area": "Robotics",
+    "stage": "Simulation",
+    "repo": 31,
+    "question": "How can a four-wheel robot use range data to navigate around an obstacle?",
+    "method": "The setup connects a simulated ROS 2 vehicle, LiDAR visualization and obstacle avoidance in Gazebo.",
+    "test": "The repository documents launch steps and sensor checks in a simulated environment.",
+    "result": "The setup provides a working reference for visualizing the range stream and motion behavior.",
+    "limit": "No physical robot test is reported.",
+    "steps": [
+      "Laser scan",
+      "Obstacle check",
+      "Simulated motion"
+    ],
+    "links": {}
+  },
+  "toxicity": {
+    "title": "Controlled toxicity in language models",
+    "area": "Language model safety",
+    "stage": "Exploratory project",
+    "repo": null,
+    "question": "How can controlled text examples help evaluate content moderation?",
+    "method": "I explored BERT-based modeling of toxic and non-toxic text using Hugging Face Transformers and PyTorch Lightning.",
+    "test": "The project focuses on contrasting language categories and their interpretation in moderation systems.",
+    "result": "The work motivates closer evaluation of context-sensitive errors.",
+    "limit": "No public benchmark or released model is associated with this description.",
+    "steps": [
+      "Text",
+      "BERT representation",
+      "Moderation analysis"
+    ],
+    "links": {}
+  },
+  "fraud": {
+    "title": "Financial fraud detection",
+    "area": "Applied machine learning",
+    "stage": "Exploratory project",
+    "repo": null,
+    "question": "How do tree ensembles differ when identifying potentially fraudulent transactions?",
+    "method": "The project compares Random Forest and XGBoost for classification.",
+    "test": "A central evaluation question is how to balance missed transactions against false alerts.",
+    "result": "The work explores model selection for fraud screening.",
+    "limit": "No public dataset, comparison table or deployment result is available for this project.",
+    "steps": [
+      "Transaction features",
+      "Tree ensembles",
+      "Classification"
+    ],
+    "links": {}
+  }
+}
